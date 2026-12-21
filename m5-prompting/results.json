@@ -1,0 +1,62 @@
+[
+  {
+    "model": "Ollama (llama3.2)",
+    "prompt": "v1_basic",
+    "accs": {
+      "role": 95.0,
+      "company": 95.0,
+      "location": 60.0,
+      "remote": 95.0,
+      "salary_min": 85.0,
+      "salary_max": 85.0
+    },
+    "avg": 85.83333333333333,
+    "retries": 11,
+    "failures": 1
+  },
+  {
+    "model": "Ollama (llama3.2)",
+    "prompt": "v2_fewshot",
+    "accs": {
+      "role": 100.0,
+      "company": 100.0,
+      "location": 100.0,
+      "remote": 100.0,
+      "salary_min": 90.0,
+      "salary_max": 90.0
+    },
+    "avg": 96.66666666666667,
+    "retries": 0,
+    "failures": 0
+  },
+  {
+    "model": "Gemini (gemini-2.5-flash)",
+    "prompt": "v1_basic",
+    "accs": {
+      "role": 65.0,
+      "company": 70.0,
+      "location": 60.0,
+      "remote": 70.0,
+      "salary_min": 70.0,
+      "salary_max": 70.0
+    },
+    "avg": 67.5,
+    "retries": 3,
+    "failures": 6
+  },
+  {
+    "model": "Gemini (gemini-2.5-flash)",
+    "prompt": "v2_fewshot",
+    "accs": {
+      "role": 70.0,
+      "company": 70.0,
+      "location": 70.0,
+      "remote": 70.0,
+      "salary_min": 70.0,
+      "salary_max": 70.0
+    },
+    "avg": 70.0,
+    "retries": 0,
+    "failures": 6
+  }
+]
