@@ -1,0 +1,22 @@
+[
+  {"id": "p1", "doc": "handbook.pdf", "page": 1, "text": "ApexLabs offers 22 paid vacation days per calendar year for full-time employees, accrued monthly. Unused vacation days up to 5 days can roll over into the following year."},
+  {"id": "p2", "doc": "handbook.pdf", "page": 2, "text": "Sick leave is separate from vacation leave. Employees receive 10 paid sick days per year. A doctor's note is required if sick leave exceeds 3 consecutive business days."},
+  {"id": "p3", "doc": "handbook.pdf", "page": 3, "text": "Remote work policy: Employees may work remotely up to 3 days per week. Core collaboration hours are 10:00 AM to 3:00 PM PKT on Tuesdays and Thursdays."},
+  {"id": "p4", "doc": "handbook.pdf", "page": 4, "text": "Equipment stipend: New hires receive a one-time $1,200 stipend to purchase a desk, chair, or external monitor. Receipts must be submitted within 60 days of start date."},
+  {"id": "p5", "doc": "handbook.pdf", "page": 5, "text": "Security error code SEC-401 means your SSO token expired. Run `apex-cli auth refresh` in the terminal to issue a fresh 12-hour token."},
+  {"id": "p6", "doc": "handbook.pdf", "page": 6, "text": "Production deployments are frozen every Friday after 2:00 PM PKT and during the last two weeks of December unless approved by the VP of Engineering."},
+  {"id": "p7", "doc": "handbook.pdf", "page": 7, "text": "Expense reimbursement for client travel covers economy flights, hotels up to $180 per night, and meals up to $50 per day. Alcohol is not reimbursable."},
+  {"id": "p8", "doc": "handbook.pdf", "page": 8, "text": "Learning budget: Full-time staff can claim up to $1,500 per year for courses, certifications, or technical books with manager pre-approval."},
+  {"id": "p9", "doc": "handbook.pdf", "page": 9, "text": "API rate limit for the internal staging gateway (gateway-stg-02) is 120 requests per minute per API key. Exceeding it returns HTTP 429 with a Retry-After header."},
+  {"id": "p10", "doc": "handbook.pdf", "page": 10, "text": "Incident severity SEV-1 indicates a full customer-facing outage. The on-call engineer must acknowledge a SEV-1 alert within 5 minutes and post an update every 15 minutes."},
+  {"id": "p11", "doc": "handbook.pdf", "page": 11, "text": "Laptop refresh cycle is every 36 months. Standard engineering laptops are 16-inch MacBook Pros with 32GB RAM or equivalent Linux workstations."},
+  {"id": "p12", "doc": "handbook.pdf", "page": 12, "text": "Password policy requires at least 14 characters, rotated only when compromise is suspected. Multi-factor authentication (MFA) via hardware key or authenticator app is mandatory."},
+  {"id": "p13", "doc": "handbook.pdf", "page": 13, "text": "Parental leave provides 16 weeks of fully paid leave for primary caregivers and 8 weeks for secondary caregivers within the first 12 months of birth or adoption."},
+  {"id": "p14", "doc": "handbook.pdf", "page": 14, "text": "Referral bonus: Employees earn $2,500 for referring a hired senior engineer and $1,000 for junior or mid-level hires, paid after the new hire completes 90 days."},
+  {"id": "p15", "doc": "handbook.pdf", "page": 15, "text": "Database backups run automatically every 6 hours and are encrypted with AES-256. Point-in-time recovery is retained for 30 days inside region eu-central-1."},
+  {"id": "p16", "doc": "handbook.pdf", "page": 16, "text": "Code reviews require at least 2 approving engineers for backend services and 1 approval for documentation updates. Self-merging is disabled on the main branch."},
+  {"id": "p17", "doc": "handbook.pdf", "page": 17, "text": "Customer data retention: Deleted user accounts are soft-deleted for 14 days to allow recovery, then permanently purged from primary tables and backups within 30 days."},
+  {"id": "p18", "doc": "handbook.pdf", "page": 18, "text": "Office hours in Lahore are 9:00 AM to 6:00 PM Monday through Friday. Free lunch is served at 1:15 PM daily in the 4th-floor cafeteria."},
+  {"id": "p19", "doc": "handbook.pdf", "page": 19, "text": "VPN access uses WireGuard profile `apex-prod-wg0`. If you see error code NET-709, disable IPv6 on your network adapter and reconnect."},
+  {"id": "p20", "doc": "handbook.pdf", "page": 20, "text": "Annual performance reviews happen in March and September. Promotion packets must be submitted by the 10th of the review month."}
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "method": "1. Scratch Cosine (NumPy)",
+    "recall@1": 96.66666666666667,
+    "recall@5": 100.0,
+    "mrr": 0.9833333333333333
+  },
+  {
+    "method": "2. Chroma Vector DB",
+    "recall@1": 96.66666666666667,
+    "recall@5": 100.0,
+    "mrr": 0.9833333333333333
+  },
+  {
+    "method": "3. Hybrid (BM25 + Dense) + Reranker",
+    "recall@1": 100.0,
+    "recall@5": 100.0,
+    "mrr": 1.0
+  }
+]
