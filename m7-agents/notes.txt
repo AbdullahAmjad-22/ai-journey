@@ -1,0 +1,7 @@
+ApexLabs Q4 Budget Summary
+- Cloud hosting budget: $4,200 per month
+- API token budget: $850 per month
+- Engineering team size: 12 developers
+- Annual learning stipend per developer: $1,500
+- Office location: Lahore, Pakistan
+- Next release date: January 15, 2027
